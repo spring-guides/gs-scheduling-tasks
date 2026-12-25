@@ -107,7 +107,7 @@ To properly test your application, you can use the https://github.com/awaitility
 @SpringBootTest
 public class ScheduledTasksTest {
 
-	@SpyBean
+	@MockitoSpyBean
 	ScheduledTasks tasks;
 
 	@Test
